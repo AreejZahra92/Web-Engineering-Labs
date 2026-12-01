@@ -33,4 +33,25 @@ My completed work for **Web Engineering**, including activities, outputs, screen
 - `week-04/layout-debug.html` — Break-and-fix exercise (flex overflow, image horizontal scroll)
 - `Web-Engineering-Lab-4.docx` — lab submission (activity screenshots + homework)
 
+## week-14-homework — Homework
+
+- Homework work for Week 14 (React)
+
+## week-15-state-and-events — State & Events
+
+- React practice for Week 15: `useState`, events, and controlled inputs
+
+## LAB-16 — useEffect & Data Fetching (React + Vite)
+
+A Vite + React project with a menu to switch between all Week 16 activities.
+
+- `src/App.jsx` — menu to switch between the activities
+- `src/components/TitleCounter.jsx` — Activity A: `useEffect` syncing `document.title` with a counter (`[]` vs `[n]`)
+- `src/components/Cart.jsx` — Activity B: removing unnecessary effects by calculating `total` and `isEmpty` during render
+- `src/components/UserList.jsx` — fetching users from an API with loading, error, empty and list states, plus Activity C (search box with derived data) and the practice activities (delete button, favorite toggle, select a user to show details)
+- `src/components/MovieSearch.jsx` — homework: debounced movie/show search (TVMaze API) with all four UI states and cleanup (timer + `AbortController`)
+- `Web-Engineering-Lab-16.docx` — lab submission (activity screenshots + explanations)
+
+**To run it:** `cd LAB-16`, `npm install`, `npm run dev`
+
 **Author:** Areej Zahra
